@@ -2,6 +2,11 @@
 
 A responsive travel-themed web application containerized using Docker and served through Nginx.
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 
 ## 📌 Project Overview
 
@@ -29,7 +34,7 @@ The application is containerized using Docker and served through an Nginx web se
 - Docker Compose for defining and managing the container.
 - Port mapping to access the application locally.
 - Docker health check to monitor container status.
-- Docker image built and prepared for Docker Hub.
+- Docker image published on Docker Hub.
 
 
 ## 🐳 Docker Architecture
@@ -129,3 +134,7 @@ docker pull emaanfatimaaa/wanderly:latest
 ### Docker Hub Repository
 
 ![Docker Hub Repository](screenshots/Screenshot%202026-11-30%20183142.png)
+
+### Docker Image Publishing
+
+![Docker Push](screenshots/Screenshot%202026-11-30%20184954.png)
