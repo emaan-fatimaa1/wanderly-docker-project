@@ -127,4 +127,5 @@ docker pull emaanfatimaaa/wanderly:latest
 ![Wanderly Application](screenshots/Screenshot%202026-11-30%20184852.png)
 
 ### Docker Hub Repository
-![Docker Hub Image](screenshots/docker-hub.png)
+
+![Docker Hub Repository](screenshots/Screenshot%202026-11-30%20183142.png)
