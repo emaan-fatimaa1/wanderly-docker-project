@@ -74,7 +74,7 @@ Make sure the following tools are installed:
 **1. Clone the repository**
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/emaan-fatimaa1/wanderly-docker-project.git
 ```
 
 **2. Navigate to the project directory**
@@ -104,3 +104,26 @@ To stop and remove the running container:
 ```bash
 docker compose down
 ```
+
+
+
+## 🐳 Docker Hub Image
+
+The Docker image is published on Docker Hub and can be pulled using the following command.
+
+**Pull the image:**
+
+```bash
+docker pull emaanfatimaaa/wanderly:latest
+```
+
+**Docker Hub Repository:** [emaanfatimaaa/wanderly](https://hub.docker.com/repository/docker/emaanfatimaaa/wanderly/general)
+
+
+## 📸 Screenshots
+
+### Application Preview
+![Wanderly Application](screenshots/wanderly-homepage.png)
+
+### Docker Hub Repository
+![Docker Hub Image](screenshots/docker-hub.png)
