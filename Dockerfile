@@ -1,8 +1,8 @@
 # Use unprivileged Nginx image
-FROM nginxinc/nginx-unprivileged:latest
+FROM nginx:latest
 
 # Copy website files
 COPY . /usr/share/nginx/html/
 
 # Expose web server port
-EXPOSE 8080
+EXPOSE 80
