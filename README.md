@@ -64,6 +64,19 @@ The application follows a simple Docker-based deployment architecture.
 4. Port mapping (`8080:80`) allows users to access the application through their browser.
 5. Docker health check monitors the container's health status.
 
+## 🧪 Additional Docker Practice
+
+During this project, I also practiced:
+
+- Docker container lifecycle management.
+- Docker image building, tagging and versioning.
+- Bind mounts and volume mapping.
+- Docker networking and container communication.
+- Environment variables and restart policies.
+- Container inspection and log monitoring.
+- Health checks and troubleshooting.
+- Docker Hub authentication, image pushing and pulling.
+
 
 ## 🚀 Getting Started
 
