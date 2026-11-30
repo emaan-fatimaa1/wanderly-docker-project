@@ -1,0 +1,581 @@
+/* ==========================
+   WANDERLY - PREMIUM DESIGN
+========================== */
+
+:root {
+    --cream: #F8F5EC;
+    --sage: #A8B5A0;
+    --green: #34483B;
+    --terracotta: #D49A7E;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==========================
+   MAIN LANDING PAGE
+========================== */
+
+.landing-page {
+    height: 100vh;
+    min-height: 650px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    color: var(--white);
+}
+
+/* Background Photography */
+
+.background-image {
+    position: absolute;
+    inset: 0;
+
+    background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=2200&q=90');
+
+    background-size: cover;
+    background-position: center 55%;
+
+    transform: scale(1.04);
+    animation: backgroundReveal 1.8s ease forwards;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(19, 35, 27, 0.72) 0%,
+            rgba(19, 35, 27, 0.32) 50%,
+            rgba(19, 35, 27, 0.12) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(15, 30, 23, 0.55),
+            transparent 35%
+        );
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+.navbar {
+    position: relative;
+    z-index: 2;
+
+    height: 105px;
+    padding: 0 9%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid rgba(255,255,255,0.18);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    color: var(--white);
+}
+
+.logo span {
+    color: var(--terracotta);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 42px;
+}
+
+.navbar nav a {
+    font-size: 12px;
+    color: rgba(255,255,255,0.85);
+    transition: 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: var(--terracotta);
+}
+
+.nav-button {
+    padding: 13px 24px;
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 30px;
+
+    font-size: 11px;
+    letter-spacing: 0.5px;
+
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: var(--white);
+    color: var(--green);
+}
+
+/* ==========================
+   HERO CONTENT
+========================== */
+
+.hero {
+    position: relative;
+    z-index: 2;
+
+    height: calc(100% - 105px);
+
+    padding: 0 12%;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    animation: fadeUp 1.2s ease;
+}
+
+.eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #E8C3A9;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(65px, 8vw, 112px);
+    font-weight: 400;
+    line-height: 1.02;
+
+    letter-spacing: -3px;
+    margin: 27px 0;
+
+    color: var(--white);
+}
+
+.hero h1 em {
+    font-weight: 400;
+    color: #D6B69E;
+}
+
+.hero-content p {
+    max-width: 430px;
+
+    font-size: 14px;
+    line-height: 2;
+
+    color: rgba(255,255,255,0.82);
+}
+
+/* Explore Button */
+
+.explore-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 35px;
+
+    margin-top: 38px;
+    padding: 17px 25px;
+
+    background: var(--cream);
+    color: var(--green);
+
+    border-radius: 3px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.35s ease;
+}
+
+.explore-button span {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.explore-button:hover {
+    background: var(--terracotta);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.explore-button:hover span {
+    transform: translate(4px, -4px);
+}
+
+/* ==========================
+   BOTTOM INFORMATION
+========================== */
+
+.hero-bottom {
+    position: absolute;
+
+    bottom: 45px;
+    left: 9%;
+    right: 9%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 22px;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.location-icon {
+    font-size: 27px;
+    color: var(--terracotta);
+}
+
+.location small {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.7);
+}
+
+.location h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.slide-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 11px;
+}
+
+.slide-info span:first-child {
+    color: var(--terracotta);
+}
+
+.slide-line {
+    width: 65px;
+    height: 1px;
+    background: rgba(255,255,255,0.7);
+}
+
+.travel-note {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.7);
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes backgroundReveal {
+    from {
+        opacity: 0.5;
+        transform: scale(1.12);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.04);
+    }
+}
+
+/* Hide extra sections for single-screen experience */
+
+.destination-preview,
+.about-preview,
+footer {
+    display: none;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .hero {
+        padding: 0 8%;
+    }
+
+    .hero-bottom {
+        left: 5%;
+        right: 5%;
+    }
+
+    .navbar nav {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .landing-page {
+        min-height: 600px;
+    }
+
+    .navbar {
+        height: 85px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .nav-button {
+        padding: 11px 16px;
+        font-size: 10px;
+    }
+
+    .hero {
+        height: calc(100% - 85px);
+        padding: 0 7%;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(58px, 13vw, 78px);
+        letter-spacing: -2px;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+        max-width: 340px;
+    }
+
+    .eyebrow {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .hero-bottom {
+        bottom: 25px;
+        padding-top: 17px;
+    }
+
+    .location h3 {
+        font-size: 15px;
+    }
+
+    .location small {
+        font-size: 7px;
+    }
+
+    .slide-info {
+        display: none;
+    }
+
+    .travel-note {
+        font-size: 7px;
+        text-align: right;
+    }
+}
+
+@media (max-height: 700px) and (min-width: 651px) {
+
+    .hero h1 {
+        font-size: 65px;
+        margin: 18px 0;
+    }
+
+    .hero-bottom {
+        bottom: 20px;
+    }
+
+    .explore-button {
+        margin-top: 20px;
+    }
+}
+
+/* ===== TEXT VISIBILITY IMPROVEMENTS ===== */
+
+.overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(13, 29, 21, 0.88) 0%,
+            rgba(13, 29, 21, 0.58) 48%,
+            rgba(13, 29, 21, 0.18) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(10, 24, 17, 0.72),
+            transparent 55%
+        );
+}
+
+.hero-content {
+    max-width: 720px;
+    text-shadow: 0 3px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero h1 {
+    font-size: clamp(76px, 8.5vw, 118px);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -2px;
+    color: #FFFFFF;
+}
+
+.hero h1 em {
+    color: #E5B99D;
+    font-weight: 500;
+}
+
+.hero-content p {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 2;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+.eyebrow {
+    color: #F0C7A9;
+    font-weight: 700;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.explore-button {
+    font-weight: 700;
+    font-size: 13px;
+    padding: 19px 29px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+}
+
+.location h3 {
+    color: #FFFFFF;
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.location small,
+.travel-note {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.slide-info {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+/* ===== FINAL LAYOUT REFINEMENTS ===== */
+
+.hero-content {
+    transform: translateY(-45px);
+    max-width: 680px;
+}
+
+.hero h1 {
+    font-size: clamp(70px, 7.5vw, 100px);
+    line-height: 1.08;
+    margin: 22px 0;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 440px;
+}
+
+.explore-button {
+    margin-top: 28px;
+    padding: 17px 27px;
+}
+
+.hero-bottom {
+    bottom: 22px;
+    padding-top: 18px;
+}
+
+.location h3 {
+    font-size: 20px;
+}
+
+@media (max-width: 650px) {
+    .hero-content {
+        transform: translateY(-20px);
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-bottom {
+        bottom: 20px;
+    }
+}
+
+/* Slider Controls */
+
+.slide-controls {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.slide-controls button {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255,255,255,0.6);
+    border-radius: 50%;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.slide-controls button:hover {
+    background: white;
+    color: #34483B;
+}
